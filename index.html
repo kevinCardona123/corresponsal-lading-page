@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BeMovil | Tu Nuevo Corresponsal Bancario</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary-color: #007bff; /* Color principal (azul) */
+            --secondary-color: #28a745; /* Color de acento (verde) */
+            --danger-color: #dc3545; /* Color de urgencia (rojo) */
+            --light-bg: #f8f9fa;
+            --dark-text: #343a40;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: var(--light-bg);
+            color: var(--dark-text);
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 960px;
+            margin: auto;
+            padding: 20px;
+        }
+
+        .header {
+            text-align: center;
+            padding: 40px 0;
+        }
+
+        .header h1 {
+            font-size: 2.8em;
+            color: var(--primary-color);
+            margin: 0;
+            line-height: 1.2;
+        }
+
+        .header p {
+            font-size: 1.2em;
+            margin-top: 10px;
+        }
+
+        /* Sección de urgencia con contador */
+        .urgency-section {
+            background-color: var(--danger-color);
+            color: #fff;
+            text-align: center;
+            padding: 20px;
+            border-radius: 10px;
+            margin-bottom: 40px;
+        }
+
+        .urgency-section h2 {
+            font-size: 1.8em;
+            margin-top: 0;
+        }
+
+        .counter {
+            font-size: 3em;
+            font-weight: 700;
+            animation: pulse 1s infinite;
+        }
+
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.1); }
+            100% { transform: scale(1); }
+        }
+
+        /* Sección de Video */
+        .video-section {
+            background-color: #fff;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            overflow: hidden;
+            margin-bottom: 40px;
+            padding: 20px;
+        }
+        
+        .video-wrapper {
+            position: relative;
+            padding-bottom: 56.25%; /* 16:9 Aspect Ratio */
+            height: 0;
+            overflow: hidden;
+        }
+
+        .video-wrapper iframe {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            border: 0;
+            border-radius: 8px;
+        }
+
+        /* Sección de Beneficios */
+        .benefits-section {
+            display: flex;
+            justify-content: space-around;
+            text-align: center;
+            flex-wrap: wrap;
+            margin-bottom: 40px;
+        }
+
+        .benefit-item {
+            flex: 1;
+            min-width: 280px;
+            margin: 15px;
+            padding: 20px;
+            background-color: #fff;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+            transition: transform 0.3s ease;
+        }
+
+        .benefit-item:hover {
+            transform: translateY(-5px);
+        }
+
+        .benefit-item h3 {
+            color: var(--primary-color);
+            font-size: 1.5em;
+        }
+
+        /* Sección del formulario */
+        .form-section {
+            background-color: #fff;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+        
+        .form-section h2 {
+            color: var(--secondary-color);
+            font-size: 2em;
+            margin-bottom: 20px;
+        }
+        
+        .form-section p {
+            font-size: 1em;
+            margin-bottom: 25px;
+        }
+
+        /* Botón de conversión principal */
+        .cta-button {
+            display: inline-block;
+            padding: 15px 30px;
+            background-color: var(--secondary-color);
+            color: #fff;
+            text-decoration: none;
+            border-radius: 50px;
+            font-size: 1.2em;
+            font-weight: 600;
+            transition: background-color 0.3s ease, transform 0.3s ease;
+        }
+
+        .cta-button:hover {
+            background-color: #218838;
+            transform: translateY(-2px);
+        }
+
+        .footer {
+            text-align: center;
+            padding: 20px 0;
+            font-size: 0.8em;
+            color: #6c757d;
+        }
+
+        @media (max-width: 768px) {
+            .header h1 {
+                font-size: 2em;
+            }
+            .counter {
+                font-size: 2.5em;
+            }
+            .benefits-section {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <header class="header">
+            <h1>Tu Corresponsal Bancario Está Aquí</h1>
+            <p>No dejes que tu negocio pierda clientes. Recupera tu servicio de corresponsalía de forma fácil y sin fallas.</p>
+        </header>
+
+        <section class="urgency-section" id="urgency-section">
+            <h2>¡OFERTA EXCLUSIVA PARA LOS PRIMEROS 100 NEGOCIOS EN [REGIÓN]!</h2>
+            <p>Cupos disponibles:</p>
+            <div class="counter" id="counter">100</div>
+            <a href="#form-section" class="cta-button" style="margin-top: 20px;">Vincularme Ahora</a>
+        </section>
+
+        <section class="video-section">
+            <h2 style="text-align:center; color: var(--primary-color);">Conoce a BeMovil, Tu Nuevo Aliado</h2>
+            <div class="video-wrapper">
+                <iframe src="https://www.youtube.com/embed/TU_ID_DE_TU_VIDEO" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+            </div>
+        </section>
+
+        <section class="benefits-section">
+            <div class="benefit-item">
+                <img src="https://via.placeholder.com/80" alt="Ícono de ingresos" style="width: 80px;">
+                <h3>Gana Más</h3>
+                <p>Altas comisiones en recargas, pagos de facturas y transferencias.</p>
+            </div>
+            <div class="benefit-item">
+                <img src="https://via.placeholder.com/80" alt="Ícono de confiabilidad" style="width: 80px;">
+                <h3>Servicio Sin Fallas</h3>
+                <p>Nuestra plataforma está diseñada para la estabilidad, para que nunca dejes de operar.</p>
+            </div>
+            <div class="benefit-item">
+                <img src="https://via.placeholder.com/80" alt="Ícono de clientes" style="width: 80px;">
+                <h3>Fideliza a Tus Clientes</h3>
+                <p>Atrae más clientes a tu negocio ofreciendo los servicios que ellos necesitan.</p>
+            </div>
+        </section>
+
+        <section class="form-section" id="form-section">
+            <h2>¡Tu negocio merece más!</h2>
+            <p>Llena el formulario para iniciar tu proceso de vinculación. En breve, recibirás tus credenciales y capacitación.</p>
+            
+            <iframe width="540" height="305" src="https://5253161e.sibforms.com/serve/MUIFAASzL4pfJ-WzoFczw7Wx1MaRyiOhIEzZF3mowLgMsYYDdKMvTEeKYpydvxp87oB0sXciEkfTwwT61ipfeABQ4DVjmGB1G7jKiJWG0aVcnDgp0zEYjxD6cewTiQywOZAMKCBorHc99mgivOiYswCgKqWuFAMs3szNHyqg-pie_ugt4Vi5dzjzUYlXdAxpMdBk0aDKe" frameborder="0" scrolling="auto" allowfullscreen style="display: block;margin-left: auto;margin-right: auto;max-width: 100%;"></iframe>
+
+            <p style="margin-top: 15px; font-size: 0.9em;">*Al registrarte, aceptas nuestras políticas de privacidad.</p>
+        </section>
+
+    </div>
+
+    <footer class="footer">
+        <p>&copy; 2025 BeMovil. Todos los derechos reservados.</p>
+    </footer>
+
+    <script>
+        // Script para el contador de urgencia
+        document.addEventListener('DOMContentLoaded', () => {
+            const counterElement = document.getElementById('counter');
+            let count = 100; // Número inicial de cupos
+            const interval = setInterval(() => {
+                // Simulación de reducción de cupos. En un caso real, esto vendría de un servidor.
+                if (count > 0) {
+                    count--;
+                    counterElement.textContent = count;
+                } else {
+                    clearInterval(interval);
+                    counterElement.textContent = '0';
+                    document.getElementById('urgency-section').style.backgroundColor = 'gray';
+                }
+            }, 5000); // Reduce el número cada 5 segundos
+        });
+    </script>
+
+</body>
+</html>
